@@ -3,7 +3,8 @@
 Thumbs.db
 .vscode/
 .idea/
-
+.venv/
+venv/
 # Blokir seluruh file python terkompilasi
 __pycache__/
 *.py[cod]
