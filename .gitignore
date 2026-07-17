@@ -1,0 +1,22 @@
+# Blokir semua file tersembunyi sistem & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Blokir seluruh file python terkompilasi
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Blokir folder data sensitif & model weights besar
+data/dataset/
+data/weights/
+*.pth
+*.onnx
+*.h5
+*.weights
+*.pkl
+
+# Blokir file run lokal
+run.sh
